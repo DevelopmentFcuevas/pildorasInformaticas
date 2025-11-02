@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="ISO-8859-1">
+		<title>Insert title here</title>
+	</head>
+	<body>
+		<h2 style="text-align: center;">Pagina de inicio</h2>
+		
+		<!-- th:object="${cliente}" -->
+		<form action="#" th:action="@{/autenticacionUsuario}" method="post">
+        	<label class="form-label">Usuario:</label>
+        	<input type="text" th:field="*{username}" class="form-control" /><br/>
+ 
+ 			<label class="form-label">Contraseña:</label>
+        	<input type="password" th:field="*{password}" class="form-control"/><br/>
+        	
+        	<button type="submit" class="btn btn-primary">Login</button>    
+    	</form>
+		
+	</body>
+</html>
